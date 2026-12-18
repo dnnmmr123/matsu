@@ -1,0 +1,34 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments & editors
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets, logs & exports
+.env
+.env.*
+!.env.example
+*.log
+logs/
+watchlist.txt
+results.json
+results.csv
+results.sqlite
+results.sqlite3
+results.db
